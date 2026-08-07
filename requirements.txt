@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langgraph
+langchain-core
+python-dotenv
+requests
+beautifulsoup4
+yt-dlp
+pycaw
+comtypes
+duckduckgo_search

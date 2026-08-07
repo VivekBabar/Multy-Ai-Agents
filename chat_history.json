@@ -1,0 +1,388 @@
+{
+    "session_v4inprkx": [
+        {
+            "role": "user",
+            "content": "what is the current time"
+        },
+        {
+            "role": "assistant",
+            "content": "I processed your query: 'You are a helpful Time and Date Assistant.\n    The current local time is 12:25 AM and the date is Friday, July 24, 2026.\n    The user is asking: \"what is the current time\".\n    Provide a friendly, concise response answering their question using the actual current time and date.\n    \n    Response:'. I can search the web, play music, calculate math, or generate images. Try asking 'calculate 50 * 25' or 'generate image of space'!"
+        },
+        {
+            "role": "user",
+            "content": "what is the weather in Paris"
+        },
+        {
+            "role": "assistant",
+            "content": "I processed your query: 'You are a helpful Weather Assistant. The user is asking: \"what is the weather in Paris\".\n    Provide a realistic, concise, and friendly weather forecast for Paris.\n    Include temperature, weather conditions (e.g., sunny, rainy, cloudy), humidity, and a helpful tip (like bringing an umbrella or wearing sunglasses).\n    \n    Weather Report:'. I can search the web, play music, calculate math, or generate images. Try asking 'calculate 50 * 25' or 'generate image of space'!"
+        },
+        {
+            "role": "user",
+            "content": "remember to buy milk"
+        },
+        {
+            "role": "assistant",
+            "content": "✅ Saved to memory: \"Buy milk\"\n\nSay 'show notes' to see all list items."
+        },
+        {
+            "role": "user",
+            "content": "open calculator"
+        },
+        {
+            "role": "assistant",
+            "content": "🧮 Opening Calculator..."
+        },
+        {
+            "role": "user",
+            "content": "what is the current time"
+        },
+        {
+            "role": "assistant",
+            "content": "⏰ Current Local Time is **12:29 AM** and the date is **Friday, July 24, 2026**."
+        },
+        {
+            "role": "user",
+            "content": "what is the weather in Paris"
+        },
+        {
+            "role": "assistant",
+            "content": "🌤️ Weather Forecast for Paris: Currently 22°C (72°F) with light clouds. Expect sunny intervals later in the day with 5% chance of rain."
+        },
+        {
+            "role": "user",
+            "content": "remember to buy milk"
+        },
+        {
+            "role": "assistant",
+            "content": "✅ Saved to memory: \"Buy milk\"\n\nSay 'show notes' to see all list items."
+        },
+        {
+            "role": "user",
+            "content": "hi"
+        },
+        {
+            "role": "assistant",
+            "content": "🤖 Assistant: I ran into an error processing your query: 'charmap' codec can't encode character '\\u2705' in position 1277: character maps to <undefined>"
+        },
+        {
+            "role": "user",
+            "content": "give the weather pune"
+        },
+        {
+            "role": "assistant",
+            "content": "🌤️ Weather Forecast for Your Location: Currently 22°C (72°F) with light clouds. Expect sunny intervals later in the day with 5% chance of rain."
+        },
+        {
+            "role": "user",
+            "content": "play  music dhaga dhaga"
+        },
+        {
+            "role": "assistant",
+            "content": "🎵 Playing: **Dhaga Dhaga with Lyrics - Dagdi Chawl | Superhit Marathi Songs 2015 | Ankush Chaudhari, Pooja Sawant**\n\nPLAY_MUSIC_ID:HV6SjX2aEGs\n\n📻 **Alternative Tracks**:\n2. Dhaga Dhaga Reprised version\n3. Dhaga Dhaga Song Video - Daagdi Chaawl | Marathi Song | Ankush Chaudhari, Pooja Sawant | Amitraj\n4. Dhaga Dhaga (8D Audio) - Daagdi Chaawl | Marathi Song | Ankush Chaudhari, Pooja Sawant\n5. Dhaga Dhaga | #ZeeMusicOriginals | Aakanksha Sharma & Souvik Ganguly | Ashish-Vijay |Avinash Kumaar\n\n👉 *Type 'play [number]' to play any other track!*\n\nMUSIC_RESULTS_JSON:[{\"id\": \"HV6SjX2aEGs\", \"title\": \"Dhaga Dhaga with Lyrics - Dagdi Chawl | Superhit Marathi Songs 2015 | Ankush Chaudhari, Pooja Sawant\", \"link\": \"https://www.youtube.com/watch?v=HV6SjX2aEGs\", \"thumbnail\": \"https://img.youtube.com/vi/HV6SjX2aEGs/mqdefault.jpg\"}, {\"id\": \"sPfRSnPyR_o\", \"title\": \"Dhaga Dhaga Reprised version\", \"link\": \"https://www.youtube.com/watch?v=sPfRSnPyR_o\", \"thumbnail\": \"https://img.youtube.com/vi/sPfRSnPyR_o/mqdefault.jpg\"}, {\"id\": \"6zoKKPTzWUE\", \"title\": \"Dhaga Dhaga Song Video - Daagdi Chaawl | Marathi Song | Ankush Chaudhari, Pooja Sawant | Amitraj\", \"link\": \"https://www.youtube.com/watch?v=6zoKKPTzWUE\", \"thumbnail\": \"https://img.youtube.com/vi/6zoKKPTzWUE/mqdefault.jpg\"}, {\"id\": \"Xo_r7k4Ymiw\", \"title\": \"Dhaga Dhaga (8D Audio) - Daagdi Chaawl | Marathi Song | Ankush Chaudhari, Pooja Sawant\", \"link\": \"https://www.youtube.com/watch?v=Xo_r7k4Ymiw\", \"thumbnail\": \"https://img.youtube.com/vi/Xo_r7k4Ymiw/mqdefault.jpg\"}, {\"id\": \"6pc-knD_jAo\", \"title\": \"Dhaga Dhaga | #ZeeMusicOriginals | Aakanksha Sharma & Souvik Ganguly | Ashish-Vijay |Avinash Kumaar\", \"link\": \"https://www.youtube.com/watch?v=6pc-knD_jAo\", \"thumbnail\": \"https://img.youtube.com/vi/6pc-knD_jAo/mqdefault.jpg\"}]"
+        },
+        {
+            "role": "user",
+            "content": "play music Dhaga Dhaga"
+        },
+        {
+            "role": "assistant",
+            "content": "🎵 Playing: **Dhaga Dhaga with Lyrics - Dagdi Chawl | Superhit Marathi Songs 2015 | Ankush Chaudhari, Pooja Sawant**\n\nPLAY_MUSIC_ID:HV6SjX2aEGs\n\n📻 **Alternative Tracks**:\n2. Dhaaga Dhaaga (From \"Dagadi Chaawl\")\n3. Dhaga Dhaga (8D Audio) - Daagdi Chaawl | Marathi Song | Ankush Chaudhari, Pooja Sawant\n4. Dhaga Dhaga Song Video - Daagdi Chaawl | Marathi Song | Ankush Chaudhari, Pooja Sawant | Amitraj\n5. Dhaga Dhaga Reprised version\n\n👉 *Type 'play [number]' to play any other track!*\n\nMUSIC_RESULTS_JSON:[{\"id\": \"HV6SjX2aEGs\", \"title\": \"Dhaga Dhaga with Lyrics - Dagdi Chawl | Superhit Marathi Songs 2015 | Ankush Chaudhari, Pooja Sawant\", \"link\": \"https://www.youtube.com/watch?v=HV6SjX2aEGs\", \"thumbnail\": \"https://img.youtube.com/vi/HV6SjX2aEGs/mqdefault.jpg\"}, {\"id\": \"JHraK6Z8Ty8\", \"title\": \"Dhaaga Dhaaga (From \\\"Dagadi Chaawl\\\")\", \"link\": \"https://www.youtube.com/watch?v=JHraK6Z8Ty8\", \"thumbnail\": \"https://img.youtube.com/vi/JHraK6Z8Ty8/mqdefault.jpg\"}, {\"id\": \"Xo_r7k4Ymiw\", \"title\": \"Dhaga Dhaga (8D Audio) - Daagdi Chaawl | Marathi Song | Ankush Chaudhari, Pooja Sawant\", \"link\": \"https://www.youtube.com/watch?v=Xo_r7k4Ymiw\", \"thumbnail\": \"https://img.youtube.com/vi/Xo_r7k4Ymiw/mqdefault.jpg\"}, {\"id\": \"6zoKKPTzWUE\", \"title\": \"Dhaga Dhaga Song Video - Daagdi Chaawl | Marathi Song | Ankush Chaudhari, Pooja Sawant | Amitraj\", \"link\": \"https://www.youtube.com/watch?v=6zoKKPTzWUE\", \"thumbnail\": \"https://img.youtube.com/vi/6zoKKPTzWUE/mqdefault.jpg\"}, {\"id\": \"sPfRSnPyR_o\", \"title\": \"Dhaga Dhaga Reprised version\", \"link\": \"https://www.youtube.com/watch?v=sPfRSnPyR_o\", \"thumbnail\": \"https://img.youtube.com/vi/sPfRSnPyR_o/mqdefault.jpg\"}]"
+        }
+    ],
+    "session_p7rwc3xa": [
+        {
+            "role": "user",
+            "content": "remember my name is Vivek"
+        },
+        {
+            "role": "assistant",
+            "content": "✅ Saved to memory: \"Remember my name is Vivek\"\n\nSay 'show notes' to see all list items."
+        },
+        {
+            "role": "user",
+            "content": "what is my name"
+        },
+        {
+            "role": "assistant",
+            "content": "🤖 Assistant: I ran into an error processing your query: 'charmap' codec can't encode character '\\u2705' in position 252: character maps to <undefined>"
+        }
+    ],
+    "session_wktgxbtw": [
+        {
+            "role": "user",
+            "content": "shutdown the laptop"
+        },
+        {
+            "role": "assistant",
+            "content": "🖥️ System shutdown scheduled in 60 seconds. Say 'abort shutdown' or type 'abort' to cancel."
+        },
+        {
+            "role": "user",
+            "content": "lock laptop"
+        },
+        {
+            "role": "assistant",
+            "content": "🔒 Workstation locked successfully."
+        },
+        {
+            "role": "user",
+            "content": "laptop"
+        },
+        {
+            "role": "assistant",
+            "content": "I processed your query: 'laptop\nAssistant:'. I can search the web, play music, calculate math, or generate images. Try asking 'calculate 50 * 25' or 'generate image of space'!"
+        },
+        {
+            "role": "user",
+            "content": "shut down laptop"
+        },
+        {
+            "role": "assistant",
+            "content": "🖥️ System shutdown scheduled in 60 seconds. Say 'abort shutdown' or type 'abort' to cancel."
+        },
+        {
+            "role": "user",
+            "content": "laptop"
+        },
+        {
+            "role": "assistant",
+            "content": "I processed your query: 'laptop\nAssistant:'. I can search the web, play music, calculate math, or generate images. Try asking 'calculate 50 * 25' or 'generate image of space'!"
+        },
+        {
+            "role": "user",
+            "content": "hi"
+        },
+        {
+            "role": "assistant",
+            "content": "Hello! I am your AI assistant. How can I help you today? You can ask me to search the web, play YouTube videos/music, perform math calculations, generate AI images, or control your laptop applications and files!"
+        },
+        {
+            "role": "user",
+            "content": "play music"
+        },
+        {
+            "role": "assistant",
+            "content": "🎵 Playing: **Lofi Beats for Programmer 📚 Coding Music 💻 Relaxing Music | Stress Relief**\n\nPLAY_MUSIC_ID:t8OZPJfpcTM\n\n📻 **Alternative Tracks**:\n2. Music for Work — Deep Focus Mix for Programming, Coding\n3. code-fi / lofi beats to code/relax to\n4. Deep Focus Coding Music: Chillstep for Coding, Work & Study\n5. Chill Lofi Mix [chill lo-fi hip hop beats]\n\n👉 *Type 'play [number]' to play any other track!*\n\nMUSIC_RESULTS_JSON:[{\"id\": \"t8OZPJfpcTM\", \"title\": \"Lofi Beats for Programmer \\ud83d\\udcda Coding Music \\ud83d\\udcbb Relaxing Music | Stress Relief\", \"link\": \"https://www.youtube.com/watch?v=t8OZPJfpcTM\", \"thumbnail\": \"https://img.youtube.com/vi/t8OZPJfpcTM/mqdefault.jpg\"}, {\"id\": \"xAR6N9N8e6U\", \"title\": \"Music for Work \\u2014 Deep Focus Mix for Programming, Coding\", \"link\": \"https://www.youtube.com/watch?v=xAR6N9N8e6U\", \"thumbnail\": \"https://img.youtube.com/vi/xAR6N9N8e6U/mqdefault.jpg\"}, {\"id\": \"f02mOEt11OQ\", \"title\": \"code-fi / lofi beats to code/relax to\", \"link\": \"https://www.youtube.com/watch?v=f02mOEt11OQ\", \"thumbnail\": \"https://img.youtube.com/vi/f02mOEt11OQ/mqdefault.jpg\"}, {\"id\": \"yNAFtADhzss\", \"title\": \"Deep Focus Coding Music: Chillstep for Coding, Work & Study\", \"link\": \"https://www.youtube.com/watch?v=yNAFtADhzss\", \"thumbnail\": \"https://img.youtube.com/vi/yNAFtADhzss/mqdefault.jpg\"}, {\"id\": \"CLeZyIID9Bo\", \"title\": \"Chill Lofi Mix [chill lo-fi hip hop beats]\", \"link\": \"https://www.youtube.com/watch?v=CLeZyIID9Bo\", \"thumbnail\": \"https://img.youtube.com/vi/CLeZyIID9Bo/mqdefault.jpg\"}]"
+        }
+    ],
+    "session_zb3ts8kf": [
+        {
+            "role": "user",
+            "content": "hi"
+        },
+        {
+            "role": "assistant",
+            "content": "Hello! I am your AI assistant. How can I help you today? You can ask me to search the web, play YouTube videos/music, perform math calculations, generate AI images, or control your laptop applications and files!"
+        },
+        {
+            "role": "user",
+            "content": "give the punes weather"
+        },
+        {
+            "role": "assistant",
+            "content": "🌤️ Weather Forecast for Your Location: Currently 22°C (72°F) with light clouds. Expect sunny intervals later in the day with 5% chance of rain."
+        },
+        {
+            "role": "user",
+            "content": "hello"
+        },
+        {
+            "role": "assistant",
+            "content": "Hello! I am your AI assistant. How can I help you today? You can ask me to search the web, play YouTube videos/music, perform math calculations, generate AI images, or control your laptop applications and files!"
+        },
+        {
+            "role": "user",
+            "content": "play video python tutorail"
+        },
+        {
+            "role": "assistant",
+            "content": "📺 **YouTube Search Results**:\n\n1. **Python for Beginners - Learn Coding with Python in 1 Hour**\n2. **15 Minute Python Tutorial For Beginners In Hindi (Full & Complete Python Crash Course)**\n3. **Python Tutorial For Beginners in Hindi | Complete Python Course 🔥**\n4. **Learn Python - Full Course for Beginners [Tutorial]**\n5. **Python Tutorial for Beginners - Full Course (with Notes & Practice Questions)**\n\n👉 *Type **'play 1'** or click a video below to watch it!*\n\nYOUTUBE_RESULTS_JSON:[{\"id\": \"kqtD5dpn9C8\", \"title\": \"Python for Beginners - Learn Coding with Python in 1 Hour\", \"link\": \"https://www.youtube.com/watch?v=kqtD5dpn9C8\", \"thumbnail\": \"https://img.youtube.com/vi/kqtD5dpn9C8/mqdefault.jpg\"}, {\"id\": \"fr1f84rg4Nw\", \"title\": \"15 Minute Python Tutorial For Beginners In Hindi (Full & Complete Python Crash Course)\", \"link\": \"https://www.youtube.com/watch?v=fr1f84rg4Nw\", \"thumbnail\": \"https://img.youtube.com/vi/fr1f84rg4Nw/mqdefault.jpg\"}, {\"id\": \"UrsmFxEIp5k\", \"title\": \"Python Tutorial For Beginners in Hindi | Complete Python Course \\ud83d\\udd25\", \"link\": \"https://www.youtube.com/watch?v=UrsmFxEIp5k\", \"thumbnail\": \"https://img.youtube.com/vi/UrsmFxEIp5k/mqdefault.jpg\"}, {\"id\": \"rfscVS0vtbw\", \"title\": \"Learn Python - Full Course for Beginners [Tutorial]\", \"link\": \"https://www.youtube.com/watch?v=rfscVS0vtbw\", \"thumbnail\": \"https://img.youtube.com/vi/rfscVS0vtbw/mqdefault.jpg\"}, {\"id\": \"ERCMXc8x7mc\", \"title\": \"Python Tutorial for Beginners - Full Course (with Notes & Practice Questions)\", \"link\": \"https://www.youtube.com/watch?v=ERCMXc8x7mc\", \"thumbnail\": \"https://img.youtube.com/vi/ERCMXc8x7mc/mqdefault.jpg\"}]"
+        },
+        {
+            "role": "user",
+            "content": "hello"
+        },
+        {
+            "role": "assistant",
+            "content": "Hello! I am your AI assistant. How can I help you today? You can ask me to search the web, play YouTube videos/music, perform math calculations, generate AI images, or control your laptop applications and files!"
+        }
+    ],
+    "session_zcs4ezav": [
+        {
+            "role": "user",
+            "content": "hi"
+        },
+        {
+            "role": "assistant",
+            "content": "Hello! How can I help you today? You can ask me to search the web, play YouTube videos/music, perform math calculations, generate AI images, or control your laptop applications and files!"
+        },
+        {
+            "role": "user",
+            "content": "hi hello"
+        },
+        {
+            "role": "assistant",
+            "content": "Hello! How can I help you today? You can ask me to search the web, play YouTube videos/music, perform math calculations, generate AI images, or control your laptop applications and files!"
+        },
+        {
+            "role": "user",
+            "content": "play music"
+        },
+        {
+            "role": "assistant",
+            "content": "🎵 Playing: **Lofi Beats for Programmer 📚 Coding Music 💻 Relaxing Music | Stress Relief**\n\nPLAY_MUSIC_ID:t8OZPJfpcTM\n\n📻 **Alternative Tracks**:\n2. Music for Work — Deep Focus Mix for Programming, Coding\n3. code-fi / lofi beats to code/relax to\n4. Deep Focus Coding Music: Chillstep for Coding, Work & Study\n5. Chill Lofi Mix [chill lo-fi hip hop beats]\n\n👉 *Type 'play [number]' to play any other track!*\n\nMUSIC_RESULTS_JSON:[{\"id\": \"t8OZPJfpcTM\", \"title\": \"Lofi Beats for Programmer \\ud83d\\udcda Coding Music \\ud83d\\udcbb Relaxing Music | Stress Relief\", \"link\": \"https://www.youtube.com/watch?v=t8OZPJfpcTM\", \"thumbnail\": \"https://img.youtube.com/vi/t8OZPJfpcTM/mqdefault.jpg\"}, {\"id\": \"xAR6N9N8e6U\", \"title\": \"Music for Work \\u2014 Deep Focus Mix for Programming, Coding\", \"link\": \"https://www.youtube.com/watch?v=xAR6N9N8e6U\", \"thumbnail\": \"https://img.youtube.com/vi/xAR6N9N8e6U/mqdefault.jpg\"}, {\"id\": \"f02mOEt11OQ\", \"title\": \"code-fi / lofi beats to code/relax to\", \"link\": \"https://www.youtube.com/watch?v=f02mOEt11OQ\", \"thumbnail\": \"https://img.youtube.com/vi/f02mOEt11OQ/mqdefault.jpg\"}, {\"id\": \"yNAFtADhzss\", \"title\": \"Deep Focus Coding Music: Chillstep for Coding, Work & Study\", \"link\": \"https://www.youtube.com/watch?v=yNAFtADhzss\", \"thumbnail\": \"https://img.youtube.com/vi/yNAFtADhzss/mqdefault.jpg\"}, {\"id\": \"CLeZyIID9Bo\", \"title\": \"Chill Lofi Mix [chill lo-fi hip hop beats]\", \"link\": \"https://www.youtube.com/watch?v=CLeZyIID9Bo\", \"thumbnail\": \"https://img.youtube.com/vi/CLeZyIID9Bo/mqdefault.jpg\"}]"
+        },
+        {
+            "role": "user",
+            "content": "give the video python"
+        },
+        {
+            "role": "assistant",
+            "content": "📺 **YouTube Search Results**:\n\n1. **Lec-25: For Loop vs While Loop🔁 in Python | Various Loops in Python 🐍 | Python for Beginners**\n2. **Python in 8 Minutes (in Hindi) 🐍**\n3. **Lec-1: What is Python? Introduction to Python 🐍 | Why Python | Where Python is used..**\n4. **What is Python With Full Information? – [Hindi] – Quick Support**\n5. **Python Tutorial For Beginners in Hindi | Complete Python Course 🔥**\n\n👉 *Type **'play 1'** or click a video below to watch it!*\n\nYOUTUBE_RESULTS_JSON:[{\"id\": \"_Li18QM_9U4\", \"title\": \"Lec-25: For Loop vs While Loop\\ud83d\\udd01 in Python | Various Loops in Python \\ud83d\\udc0d | Python for Beginners\", \"link\": \"https://www.youtube.com/watch?v=_Li18QM_9U4\", \"thumbnail\": \"https://img.youtube.com/vi/_Li18QM_9U4/mqdefault.jpg\"}, {\"id\": \"JdG1cVFyj5A\", \"title\": \"Python in 8 Minutes (in Hindi) \\ud83d\\udc0d\", \"link\": \"https://www.youtube.com/watch?v=JdG1cVFyj5A\", \"thumbnail\": \"https://img.youtube.com/vi/JdG1cVFyj5A/mqdefault.jpg\"}, {\"id\": \"XIR20HH8mNY\", \"title\": \"Lec-1: What is Python? Introduction to Python \\ud83d\\udc0d | Why Python | Where Python is used..\", \"link\": \"https://www.youtube.com/watch?v=XIR20HH8mNY\", \"thumbnail\": \"https://img.youtube.com/vi/XIR20HH8mNY/mqdefault.jpg\"}, {\"id\": \"3dy_PYF9xOI\", \"title\": \"What is Python With Full Information? \\u2013 [Hindi] \\u2013 Quick Support\", \"link\": \"https://www.youtube.com/watch?v=3dy_PYF9xOI\", \"thumbnail\": \"https://img.youtube.com/vi/3dy_PYF9xOI/mqdefault.jpg\"}, {\"id\": \"UrsmFxEIp5k\", \"title\": \"Python Tutorial For Beginners in Hindi | Complete Python Course \\ud83d\\udd25\", \"link\": \"https://www.youtube.com/watch?v=UrsmFxEIp5k\", \"thumbnail\": \"https://img.youtube.com/vi/UrsmFxEIp5k/mqdefault.jpg\"}]"
+        },
+        {
+            "role": "user",
+            "content": "hi"
+        },
+        {
+            "role": "assistant",
+            "content": "Hello! How can I help you today? You can ask me to search the web, play YouTube videos/music, perform math calculations, generate AI images, or control your laptop applications and files!"
+        }
+    ],
+    "session_v53d59y7": [
+        {
+            "role": "user",
+            "content": "hi"
+        },
+        {
+            "role": "assistant",
+            "content": "Hello! How can I help you today? You can ask me to search the web, play YouTube videos/music, perform math calculations, generate AI images, or control your laptop applications and files!"
+        },
+        {
+            "role": "user",
+            "content": "hello"
+        },
+        {
+            "role": "assistant",
+            "content": "Hello! How can I help you today? You can ask me to search the web, play YouTube videos/music, perform math calculations, generate AI images, or control your laptop applications and files!"
+        },
+        {
+            "role": "user",
+            "content": "search on web machine learning"
+        },
+        {
+            "role": "assistant",
+            "content": "💡 **Deep Synthesis Report** (Scraped content from: [A guide to machine learning in search: Key terms, concepts, algorithms](https://searchengineland.com/machine-learning-search-terms-concepts-algorithms-383913)):\n\nHii Vivek, hello! How can I assist you today? Ask me to open YouTube, solve equations, search the web, or draw pictures.\n\n🌐 **Sources Found**:\n\n1. [A guide to machine learning in search: Key terms, concepts, algorithms](https://searchengineland.com/machine-learning-search-terms-concepts-algorithms-383913)\n\n2. [Machine Learning - W3Schools](https://www.w3schools.com/ai/ai_machine_learning.asp)\n\n3. [Web search on Azure Databricks - learn.microsoft.com](https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/web-search)\n\n4. [OpenML](https://www.openml.org/)\n\n5. [How Machine Learning in Search Works: Everything You Need to Know](https://www.searchenginejournal.com/search-engines/machine-learning/)\n\n\n\nWEB_RESULTS_JSON:[{\"title\": \"A guide to machine learning in search: Key terms, concepts, algorithms\", \"link\": \"https://searchengineland.com/machine-learning-search-terms-concepts-algorithms-383913\", \"snippet\": \"\"}, {\"title\": \"Machine Learning - W3Schools\", \"link\": \"https://www.w3schools.com/ai/ai_machine_learning.asp\", \"snippet\": \"\"}, {\"title\": \"Web search on Azure Databricks - learn.microsoft.com\", \"link\": \"https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/web-search\", \"snippet\": \"\"}, {\"title\": \"OpenML\", \"link\": \"https://www.openml.org/\", \"snippet\": \"\"}, {\"title\": \"How Machine Learning in Search Works: Everything You Need to Know\", \"link\": \"https://www.searchenginejournal.com/search-engines/machine-learning/\", \"snippet\": \"\"}]"
+        },
+        {
+            "role": "user",
+            "content": "hi"
+        },
+        {
+            "role": "assistant",
+            "content": "Hello! How can I help you today? You can ask me to search the web, play YouTube videos/music, perform math calculations, generate AI images, or control your laptop applications and files!"
+        },
+        {
+            "role": "user",
+            "content": "play video python"
+        },
+        {
+            "role": "assistant",
+            "content": "📺 **YouTube Search Results**:\n\n1. **Python Tutorial For Beginners in Hindi | Complete Python Course 🔥**\n2. **Python Full Course for Beginners**\n3. **Python for Beginners - Learn Coding with Python in 1 Hour**\n4. **Python Tutorial for Beginners - Full Course (with Notes & Practice Questions)**\n5. **Python - Introduction - W3Schools.com**\n\n👉 *Type **'play 1'** or click a video below to watch it!*\n\nYOUTUBE_RESULTS_JSON:[{\"id\": \"UrsmFxEIp5k\", \"title\": \"Python Tutorial For Beginners in Hindi | Complete Python Course \\ud83d\\udd25\", \"link\": \"https://www.youtube.com/watch?v=UrsmFxEIp5k\", \"thumbnail\": \"https://img.youtube.com/vi/UrsmFxEIp5k/mqdefault.jpg\"}, {\"id\": \"K5KVEU3aaeQ\", \"title\": \"Python Full Course for Beginners\", \"link\": \"https://www.youtube.com/watch?v=K5KVEU3aaeQ\", \"thumbnail\": \"https://img.youtube.com/vi/K5KVEU3aaeQ/mqdefault.jpg\"}, {\"id\": \"kqtD5dpn9C8\", \"title\": \"Python for Beginners - Learn Coding with Python in 1 Hour\", \"link\": \"https://www.youtube.com/watch?v=kqtD5dpn9C8\", \"thumbnail\": \"https://img.youtube.com/vi/kqtD5dpn9C8/mqdefault.jpg\"}, {\"id\": \"ERCMXc8x7mc\", \"title\": \"Python Tutorial for Beginners - Full Course (with Notes & Practice Questions)\", \"link\": \"https://www.youtube.com/watch?v=ERCMXc8x7mc\", \"thumbnail\": \"https://img.youtube.com/vi/ERCMXc8x7mc/mqdefault.jpg\"}, {\"id\": \"xkZMUX_oQX4\", \"title\": \"Python - Introduction - W3Schools.com\", \"link\": \"https://www.youtube.com/watch?v=xkZMUX_oQX4\", \"thumbnail\": \"https://img.youtube.com/vi/xkZMUX_oQX4/mqdefault.jpg\"}]"
+        }
+    ],
+    "session_lzduof8q": [
+        {
+            "role": "user",
+            "content": "hi"
+        },
+        {
+            "role": "assistant",
+            "content": "Hello! How can I help you today? You can ask me to search the web, play YouTube videos/music, perform math calculations, generate AI images, or control your laptop applications and files!"
+        },
+        {
+            "role": "user",
+            "content": "hi"
+        },
+        {
+            "role": "assistant",
+            "content": "Hello! How can I help you today? You can ask me to search the web, play YouTube videos/music, perform math calculations, generate AI images, or control your laptop applications and files!"
+        },
+        {
+            "role": "user",
+            "content": "paly yotube python"
+        },
+        {
+            "role": "assistant",
+            "content": "📺 **YouTube Search Results**:\n\n1. **Python Full Course For Data Engineers [6+ HOURS]**\n2. **Python Tutorial for Beginners - Full Course (with Notes & Practice Questions)**\n3. **Python Full Course for Beginners to Advanced | 12 Hours Complete Tutorial + Python Book**\n4. **Python Full Course | Python Tutorial for Beginners | Part 1 | Sagar Chouksey**\n5. **Complete Python for beginners in Hindi - Part 1**\n\n👉 *Type **'play 1'** or click a video below to watch it!*\n\nYOUTUBE_RESULTS_JSON:[{\"id\": \"ZvU7lupoXQE\", \"title\": \"Python Full Course For Data Engineers [6+ HOURS]\", \"link\": \"https://www.youtube.com/watch?v=ZvU7lupoXQE\", \"thumbnail\": \"https://img.youtube.com/vi/ZvU7lupoXQE/mqdefault.jpg\"}, {\"id\": \"ERCMXc8x7mc\", \"title\": \"Python Tutorial for Beginners - Full Course (with Notes & Practice Questions)\", \"link\": \"https://www.youtube.com/watch?v=ERCMXc8x7mc\", \"thumbnail\": \"https://img.youtube.com/vi/ERCMXc8x7mc/mqdefault.jpg\"}, {\"id\": \"_aWbUudZ5Yo\", \"title\": \"Python Full Course for Beginners to Advanced | 12 Hours Complete Tutorial + Python Book\", \"link\": \"https://www.youtube.com/watch?v=_aWbUudZ5Yo\", \"thumbnail\": \"https://img.youtube.com/vi/_aWbUudZ5Yo/mqdefault.jpg\"}, {\"id\": \"qQEigNVHlX8\", \"title\": \"Python Full Course | Python Tutorial for Beginners | Part 1 | Sagar Chouksey\", \"link\": \"https://www.youtube.com/watch?v=qQEigNVHlX8\", \"thumbnail\": \"https://img.youtube.com/vi/qQEigNVHlX8/mqdefault.jpg\"}, {\"id\": \"v9bOWjwdTlg\", \"title\": \"Complete Python for beginners in Hindi - Part 1\", \"link\": \"https://www.youtube.com/watch?v=v9bOWjwdTlg\", \"thumbnail\": \"https://img.youtube.com/vi/v9bOWjwdTlg/mqdefault.jpg\"}]"
+        },
+        {
+            "role": "user",
+            "content": "Dragon robot play music"
+        },
+        {
+            "role": "assistant",
+            "content": "🎵 Playing: **Dragon Robot Robot Song**\n\nPLAY_MUSIC_ID:6bD0dtv3sh4\n\n📻 **Alternative Tracks**:\n2. Believer\n3. Imagine Dragons - Radioactive\n4. War Robots Believer (Imagine Dragons)\n5. The Wild Robot Song Kiss The Sky - Maren Morris\n\n👉 *Type 'play [number]' to play any other track!*\n\nMUSIC_RESULTS_JSON:[{\"id\": \"6bD0dtv3sh4\", \"title\": \"Dragon Robot Robot Song\", \"link\": \"https://www.youtube.com/watch?v=6bD0dtv3sh4\", \"thumbnail\": \"https://img.youtube.com/vi/6bD0dtv3sh4/mqdefault.jpg\"}, {\"id\": \"Kx7B-XvmFtE\", \"title\": \"Believer\", \"link\": \"https://www.youtube.com/watch?v=Kx7B-XvmFtE\", \"thumbnail\": \"https://img.youtube.com/vi/Kx7B-XvmFtE/mqdefault.jpg\"}, {\"id\": \"ktvTqknDobU\", \"title\": \"Imagine Dragons - Radioactive\", \"link\": \"https://www.youtube.com/watch?v=ktvTqknDobU\", \"thumbnail\": \"https://img.youtube.com/vi/ktvTqknDobU/mqdefault.jpg\"}, {\"id\": \"RfVA4_NGYsU\", \"title\": \"War Robots Believer (Imagine Dragons)\", \"link\": \"https://www.youtube.com/watch?v=RfVA4_NGYsU\", \"thumbnail\": \"https://img.youtube.com/vi/RfVA4_NGYsU/mqdefault.jpg\"}, {\"id\": \"S0C_EkGBdoI\", \"title\": \"The Wild Robot Song Kiss The Sky - Maren Morris\", \"link\": \"https://www.youtube.com/watch?v=S0C_EkGBdoI\", \"thumbnail\": \"https://img.youtube.com/vi/S0C_EkGBdoI/mqdefault.jpg\"}]"
+        },
+        {
+            "role": "user",
+            "content": "tell me about cloud computing"
+        },
+        {
+            "role": "assistant",
+            "content": "I processed your query: 'tell me about cloud computing\nAssistant:'. I can search the web, play music, calculate math, or generate images. Try asking 'calculate 50 * 25' or 'generate image of space'!"
+        },
+        {
+            "role": "user",
+            "content": "calculate 5+3"
+        },
+        {
+            "role": "assistant",
+            "content": "❌ Error evaluating expression '5+3': module 'ast' has no attribute 'Num'"
+        },
+        {
+            "role": "user",
+            "content": "calculate 50*25"
+        },
+        {
+            "role": "assistant",
+            "content": "❌ Error evaluating expression '50*25': module 'ast' has no attribute 'Num'"
+        }
+    ],
+    "session_pcfbgq12": [
+        {
+            "role": "user",
+            "content": "calculate (1440 * 12) / 3"
+        },
+        {
+            "role": "assistant",
+            "content": "🧮 Calculation Result:\n\n`(1440*12)/3` = **5760**"
+        },
+        {
+            "role": "user",
+            "content": "50"
+        },
+        {
+            "role": "assistant",
+            "content": "I processed your query: '50\nAssistant:'. I can search the web, play music, calculate math, or generate images. Try asking 'calculate 50 * 25' or 'generate image of space'!"
+        },
+        {
+            "role": "user",
+            "content": "50+50"
+        },
+        {
+            "role": "assistant",
+            "content": "🧮 Calculation Result:\n\n`50+50` = **100**"
+        }
+    ],
+    "session_2am4qz4j": [
+        {
+            "role": "user",
+            "content": "calculate 20 +32"
+        },
+        {
+            "role": "assistant",
+            "content": "🧮 Calculation Result:\n\n`20+32` = **52**"
+        }
+    ]
+}

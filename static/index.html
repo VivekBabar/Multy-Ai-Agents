@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS AI - Multi-Agent Dashboard</title>
+    <!-- Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for high-quality icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styled stylesheet -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="glass-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <i class="fa-solid fa-network-wired logo-icon"></i>
+                <div class="brand-text">
+                    <h1>NEXUS AI</h1>
+                    <span>Multi-Agent Platform</span>
+                </div>
+            </div>
+
+            <div class="sidebar-divider"></div>
+
+            <!-- Active LLM Provider Status Card -->
+            <div class="status-card glass-panel">
+                <div class="status-header">
+                    <span class="status-title">LLM PROVIDER</span>
+                    <span class="status-dot green" id="statusDot"></span>
+                </div>
+                <div class="status-value" id="activeProvidr">Ollama Mystral </div>
+                <button class="settings-btn" id="openKeysBtn">
+                    <i class="fa-solid fa-key"></i> 
+                </button>
+            </div>
+
+            <div class="sidebar-divider"></div>
+
+            <!-- Agent Node Registry -->
+            <nav class="agent-registry">
+                <h2>AGENT REGISTRY</h2>
+                <div class="agent-item active" data-agent="general_agent">
+                    <div class="agent-icon-wrapper general">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+                    <div class="agent-info">
+                        <h3>General Agent</h3>
+                        <p>Conversations & Greetings</p>
+                    </div>
+                </div>
+                <div class="agent-item active" data-agent="web_agent">
+                    <div class="agent-icon-wrapper web">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <div class="agent-info">
+                        <h3>Web Agent</h3>
+                        <p>Search & Synthesis</p>
+                    </div>
+                </div>
+                <div class="agent-item active" data-agent="youtube_agent">
+                    <div class="agent-icon-wrapper youtube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </div>
+                    <div class="agent-info">
+                        <h3>YouTube Agent</h3>
+                        <p>Video Search & Playback</p>
+                    </div>
+                </div>
+                <div class="agent-item active" data-agent="music_agent">
+                    <div class="agent-icon-wrapper music">
+                        <i class="fa-solid fa-music"></i>
+                    </div>
+                    <div class="agent-info">
+                        <h3>Music Agent</h3>
+                        <p>Music Playlists & Audio</p>
+                    </div>
+                </div>
+                <div class="agent-item active" data-agent="calculator_agent">
+                    <div class="agent-icon-wrapper math">
+                        <i class="fa-solid fa-calculator"></i>
+                    </div>
+                    <div class="agent-info">
+                        <h3>Calculator Agent</h3>
+                        <p>Safe Mathematical AST</p>
+                    </div>
+                </div>
+                <div class="agent-item active" data-agent="image_agent">
+                    <div class="agent-icon-wrapper image">
+                        <i class="fa-solid fa-image"></i>
+                    </div>
+                    <div class="agent-info">
+                        <h3>Image Generator</h3>
+                        <p>AI Creative Synthesizer</p>
+                    </div>
+                </div>
+                <div class="agent-item active" data-agent="notes_agent">
+                    <div class="agent-icon-wrapper notes">
+                        <i class="fa-solid fa-clipboard-list"></i>
+                    </div>
+                    <div class="agent-info">
+                        <h3>Memos & Notes</h3>
+                        <p>Contextual Memory Cache</p>
+                    </div>
+                </div>
+                <div class="agent-item active" data-agent="weather_agent">
+                    <div class="agent-icon-wrapper web" style="background: linear-gradient(135deg, #00f0ff, #0077ff);">
+                        <i class="fa-solid fa-cloud-sun"></i>
+                    </div>
+                    <div class="agent-info">
+                        <h3>Weather Agent</h3>
+                        <p>Forecasts & Reports</p>
+                    </div>
+                </div>
+                <div class="agent-item active" data-agent="time_agent">
+                    <div class="agent-icon-wrapper notes" style="background: linear-gradient(135deg, #7209b7, #f72585);">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <div class="agent-info">
+                        <h3>Time & Date Agent</h3>
+                        <p>Local Time Tracking</p>
+                    </div>
+                </div>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <p></p>
+            </div>
+        </aside>
+
+        <!-- Main Dashboard Workspace -->
+        <main class="workspace">
+            <!-- Header bar -->
+            <header class="topbar glass-panel">
+                <div class="topbar-left">
+                    <span class="session-label">Session ID:</span>
+                    <span class="session-id" id="sessionIdVal">session_90a1f</span>
+                    <button class="icon-btn" id="newSessionBtn" title="Reset Session">
+                        <i class="fa-solid fa-rotate-left"></i>
+                    </button>
+                </div>
+                <div class="topbar-right">
+                    <!-- Jarvis Voice Toggle -->
+                    <button class="settings-btn voice-toggle-btn active" id="speakToggleBtn" title="Toggle neuro Voice Response">
+                        <i class="fa-solid fa-volume-high"></i> Voice On
+                    </button>
+                    <div class="connection-status">
+                        <i class="fa-solid fa-cloud-bolt"></i> Live Connected
+                    </div>
+                </div>
+            </header>
+
+            <!-- Agent Trace Graph Visualization -->
+            <section class="trace-section glass-panel">
+                <div class="section-title">
+                    <i class="fa-solid fa-diagram-project"></i> Real-time Execution Flow Trace
+                </div>
+                <div class="flow-graph">
+                    <div class="graph-node" id="node-user">
+                        <i class="fa-solid fa-user"></i>
+                        <span>User Input</span>
+                    </div>
+                    <div class="graph-connector" id="conn-user-router"></div>
+                    <div class="graph-node" id="node-router">
+                        <i class="fa-solid fa-arrows-split-up-and-left"></i>
+                        <span>Router</span>
+                    </div>
+                    <div class="graph-connector" id="conn-router-agent"></div>
+                    <div class="graph-node-group">
+                        <div class="agent-subnode" id="node-general_agent" title="General conversational node">
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+                        <div class="agent-subnode" id="node-web_agent" title="Web search node">
+                            <i class="fa-solid fa-globe"></i>
+                        </div>
+                        <div class="agent-subnode" id="node-youtube_agent" title="YouTube lookup node">
+                            <i class="fa-brands fa-youtube"></i>
+                        </div>
+                        <div class="agent-subnode" id="node-music_agent" title="Music playback node">
+                            <i class="fa-solid fa-music"></i>
+                        </div>
+                        <div class="agent-subnode" id="node-calculator_agent" title="Calculator node">
+                            <i class="fa-solid fa-calculator"></i>
+                        </div>
+                        <div class="agent-subnode" id="node-image_agent" title="Image generation node">
+                            <i class="fa-solid fa-image"></i>
+                        </div>
+                        <div class="agent-subnode" id="node-system_agent" title="Local OS System Agent node">
+                            <i class="fa-solid fa-desktop"></i>
+                        </div>
+                        <div class="agent-subnode" id="node-notes_agent" title="Notes & reminders node">
+                            <i class="fa-solid fa-clipboard-list"></i>
+                        </div>
+                        <div class="agent-subnode" id="node-weather_agent" title="Weather forecast node">
+                            <i class="fa-solid fa-cloud-sun"></i>
+                        </div>
+                        <div class="agent-subnode" id="node-time_agent" title="Time and date node">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                    </div>
+                    <div class="graph-connector" id="conn-agent-output"></div>
+                    <div class="graph-node" id="node-output">
+                        <i class="fa-solid fa-reply"></i>
+                        <span>Output</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Middle Flex: Chat on left, media widget on right -->
+            <div class="middle-content">
+                <!-- Chat Window -->
+                <section class="chat-container glass-panel">
+                    <div class="chat-header">
+                        <i class="fa-solid fa-message"></i> Nexus Terminal Interface
+                    </div>
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message system">
+                            <div class="avatar"><i class="fa-solid fa-robot"></i></div>
+                            <div class="msg-content">
+                                <p>Welcome to <strong>NEXUS AI</strong>! I am a multi-agent system built using <strong>LangGraph</strong>. I can route and answer questions across several specialized engines.</p>
+                                <p>Try typing:
+                                    <ul>
+                                        <li><code>who is the current president of the USA?</code> (Web Search)</li>
+                                        <li><code>search building a wood desk tutorial</code> (YouTube)</li>
+                                        <li><code>play synthwave coding beats</code> (Music Video)</li>
+                                        <li><code>calculate (1440 * 12) / 3</code> (Math Calculator)</li>
+                                        <li><code>generate image of a neon city in cyberpunk style</code> (AI Image)</li>
+                                        <li><code>open notepad</code> or <code>mute volume</code> (Local OS Controls)</li>
+                                        <li>🎙️ <em>Or click the microphone icon and speak!</em></li>
+                                    </ul>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chat-input-bar">
+                        <button class="settings-btn mic-btn" id="micBtn" title="Speak Command (Jarvis Mode)">
+                            <i class="fa-solid fa-microphone"></i>
+                        </button>
+                        <input type="text" id="userInput" placeholder="Ask Nexus anything or click mic to speak..." autofocus autocomplete="off">
+                        <button id="sendBtn">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Media Display Panel (For Youtube videos, images, search details) -->
+                <section class="media-container glass-panel" id="mediaContainer">
+                    <div class="media-header">
+                        <span id="mediaHeaderTitle"><i class="fa-solid fa-compact-disc"></i> Player Console</span>
+                        <button class="close-media-btn" id="closeMediaBtn"><i class="fa-solid fa-xmark"></i></button>
+                    </div>
+                    <div class="media-body" id="mediaBody">
+                        <div class="media-placeholder">
+                            <i class="fa-solid fa-photo-film"></i>
+                            <p>No media playing.</p>
+                            <span>Trigger YouTube, Music, or Image agents to see interactive content.</span>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- API Key Configuration Modal -->
+    <div class="modal" id="keysModal">
+        <div class="modal-content glass-panel">
+            <div class="modal-header">
+                <h2>Configure LLM Credentials</h2>
+                <button class="close-btn" id="closeKeysBtn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Plug in your API keys to enable real-world large language models (Gemini or OpenAI). Leave blank to fall back to the local offline <strong>Smart Mock LLM</strong>.</p>
+                <div class="input-group">
+                    <label for="geminiKeyInput"><i class="fa-solid fa-gemini"></i> ollama mystral</label>
+                    <input type="password" id="geminiKeyInput" placeholder="AIzaSy...">
+                </div>
+                <div class="input-group">
+                    <label for="openaiKeyInput"><i class="fa-solid fa-bolt"></i> OpenAI API Key</label>
+                    <input type="password" id="openaiKeyInput" placeholder="sk-proj-...">
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="save-btn" id="saveKeysBtn"><i class="fa-solid fa-check"></i> Save Credentials</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Jarvis Voice Assistant Floating Orb -->
+    <button class="jarvis-floating-btn" id="jarvisFloatingBtn" title="Activate neuro Holographic Voice Link">
+        <div class="orb-ring ring-1"></div>
+        <div class="orb-ring ring-2"></div>
+        <div class="orb-core">
+            <i class="fa-solid fa-brain"></i>
+        </div>
+        <span class="orb-label">NEXUS AI VOICE</span>
+    </button>
+
+    <!-- Holographic Jarvis Voice Interface Overlay -->
+    <div class="jarvis-overlay" id="jarvisVoiceOverlay">
+        <div class="jarvis-overlay-background"></div>
+        <div class="jarvis-overlay-content glass-panel">
+            <div class="jarvis-overlay-header">
+                <div class="jarvis-brand">
+                    <i class="fa-solid fa-circle-nodes jarvis-logo-icon"></i>
+                    <div class="jarvis-brand-text">
+                        <h2>NEXUS AI VOICE PROTOCOL</h2>
+                        <span>Voice Interface Active</span>
+                    </div>
+                </div>
+                <button class="close-overlay-btn" id="closeJarvisOverlayBtn" title="Deactivate Voice Link">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            
+            <div class="visualizer-container">
+                <!-- Circular Moving Neurons Canvas -->
+                <canvas id="jarvisCanvas"></canvas>
+                
+                <div class="jarvis-status-wrapper">
+                    <span class="jarvis-status-text" id="jarvisVoiceStatus">INITIALIZING CORE...</span>
+                    <div class="jarvis-glow-ring"></div>
+                </div>
+            </div>
+
+            <!-- Speech Real-time Log Widget -->
+            <div class="speech-log-panel">
+                <div class="log-title"><i class="fa-solid fa-terminal"></i> Holographic Speech Feed</div>
+                <div class="log-output-box">
+                    <div class="log-line user-speech-line">
+                        <span class="prefix">USER:</span>
+                        <span class="text" id="voiceUserText">Waiting for command...</span>
+                    </div>
+                    <div class="log-line jarvis-speech-line">
+                        <span class="prefix">JARVIS:</span>
+                        <span class="text" id="voiceJarvisText">Online and ready, Vivek.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="overlay-footer-controls">
+                <button class="control-circle-btn" id="voiceMuteBtn" title="Listen / Stop Listening">
+                    <i class="fa-solid fa-microphone"></i>
+                </button>
+                <button class="control-circle-btn close-action-btn" id="voiceCloseBtn" title="Deactivate Jarvis Voice">
+                    <i class="fa-solid fa-power-off"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
